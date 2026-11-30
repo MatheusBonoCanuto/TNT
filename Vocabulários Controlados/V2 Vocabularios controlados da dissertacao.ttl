@@ -426,7 +426,7 @@ wwitheme:Album a skos:Concept ;
     skos:prefLabel "Álbum"@pt ;
     skos:inScheme wwitheme:WWIThemeScheme ;
     skos:broader wwitheme:PrintedDocumentaryAndInformationForms ;
-    skos:exactMatch <http://www.wikidata.org/entity/Q482994> ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q1173065> ;
     skos:scopeNote "Termo temático extraído dos metadados Europeana. Ocorrências na planilha curada: 1."@pt ;
     skos:note "Metadados provindos do campo [edmConceptPrefLabelLangAware] na Europeana."@pt .
 
@@ -572,7 +572,7 @@ wwitheme:Calendar a skos:Concept ;
     skos:prefLabel "Calendário"@pt ;
     skos:inScheme wwitheme:WWIThemeScheme ;
     skos:broader wwitheme:PrintedDocumentaryAndInformationForms ;
-    skos:exactMatch <http://www.wikidata.org/entity/Q12132> ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q12027715> ;
     skos:scopeNote "Termo temático extraído dos metadados Europeana. Ocorrências na planilha curada: 1."@pt ;
     skos:note "Metadados provindos do campo [edmConceptPrefLabelLangAware] na Europeana."@pt .
 
@@ -588,10 +588,10 @@ wwitheme:Censorship a skos:Concept ;
 
 wwitheme:Chanson a skos:Concept ;
     skos:prefLabel "Chanson"@en ;
-    skos:prefLabel "Canção"@pt ;
+    skos:prefLabel "Canção francesa"@pt ;
     skos:inScheme wwitheme:WWIThemeScheme ;
     skos:broader wwitheme:VisualAudiovisualAndArtisticMedia ;
-    skos:exactMatch <http://www.wikidata.org/entity/Q1062328> ;
+    skos:exactMatch <http://www.wikidata.org/entity/Q1062400> ;
     skos:scopeNote "Termo temático extraído dos metadados Europeana. Ocorrências na planilha curada: 1."@pt ;
     skos:note "Metadados provindos do campo [edmConceptPrefLabelLangAware] na Europeana."@pt .
 
@@ -1753,7 +1753,6 @@ wwitheme:TableClock a skos:Concept ;
     skos:inScheme wwitheme:WWIThemeScheme ;
     skos:broader wwitheme:MaterialCultureAndObjects ;
     skos:exactMatch <http://vocab.getty.edu/aat/300041585> ;
-    skos:exactMatch <http://www.wikidata.org/entity/Q106654200> ;
     skos:scopeNote "Termo temático extraído dos metadados Europeana. Ocorrências na planilha curada: 2."@pt ;
     skos:note "Metadados provindos do campo [edmConceptPrefLabelLangAware] na Europeana."@pt .
 
@@ -1900,7 +1899,7 @@ wwitheme:WomenAndWar a skos:Concept ;
     skos:prefLabel "Mulheres e guerra"@pt ;
     skos:inScheme wwitheme:WWIThemeScheme ;
     skos:broader wwitheme:SocietyGroupsAndDailyLife ;
-    skos:exactMatch <http://www.wikidata.org/entity/Q139904087> ;
+    skos:exactMatch <http://id.worldcat.org/fast/1177123> ;
     skos:scopeNote "Termo temático extraído dos metadados Europeana. Ocorrências na planilha curada: 20."@pt ;
     skos:note "Metadados provindos do campo [edmConceptPrefLabelLangAware] na Europeana."@pt .
 
