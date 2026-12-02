@@ -2,13 +2,13 @@
 
 ## Sobre este arquivo
 
-Este arquivo apresenta, em linguagem natural, a introdução, as onze interpretações curatoriais e o encerramento do TNT-1, proporcionando sua leitura sem depender dos códigos, das consultas ou dos arquivos RDF da pesquisa. O conteúdo corresponde aos textos curatoriais registrados nos dados estruturados; os identificadores dos objetos permitem relacionar esta apresentação às planilhas e à ABox.
+Este arquivo apresenta, em linguagem natural, a introdução, as onze interpretações curatoriais e o encerramento do TNT Cinema e Memória da Primeira Guerra Mundial, proporcionando sua leitura sem depender dos códigos, das consultas ou dos arquivos RDF da pesquisa. O conteúdo corresponde aos textos curatoriais registrados nos dados estruturados; os identificadores dos objetos permitem relacionar esta apresentação às planilhas e à ABox.
 
 As interpretações são apresentadas integralmente, na ordem do trajeto, acompanhadas da datação dos objetos e das fontes consultadas. Este documento não apresenta as 39 articulações narrativo-curatoriais nem suas justificativas.
 
 **Autoria curatorial:** Matheus Bono Canuto.
 
-## Introdução do TNT-1
+## Introdução do TNT Cinema e Memória da Primeira Guerra Mundial
 
 **Pergunta curatorial:** De que modos o cinema participou da construção da memória da Primeira Guerra Mundial?
 
@@ -544,7 +544,7 @@ O discurso de Lluís Companys diz: "‘Who are you? I am a Catalan in an unshake
 - <https://web.gencat.cat/es/generalitat/qui-som/historia-generalitat/generalitat-contemporania>
 - <https://encyclopedia.ushmm.org/content/es/article/spanish-civil-war>
 
-## Encerramento do TNT-1
+## Encerramento do TNT Cinema e Memória da Primeira Guerra Mundial
 
 Este primeiro Trajeto Narrativo Temático, intitulado "Cinema e memória da Primeira Guerra Mundial", buscou responder à pergunta curatorial: De que modos o cinema participou da construção da memória da Primeira Guerra Mundial? O recorte cronológico de vinte anos entre o primeiro e o último objeto (1918—1938) nos permitiu percorrer praticamente todo o período entre a Primeira Guerra Mundial e a Segunda Guerra Mundial, além de apresentar como o cinema foi utilizado para rememorar a Primeira Guerra em sete contextos nacionais e territoriais: Reino Unido, França, Romênia, Alemanha, Bélgica, Estados Unidos e Espanha, com particular atenção à Catalunha.
 
